@@ -1,0 +1,16 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int N, T;
+    string curr;
+    cin >> N >> T >> curr;
+    vector<vector<int>> contacts(T, {0, 0, 0});
+    for(vector<int> &p : contacts) { cin >> p[0] >> p[1] >> p[2]; }
+    sort(contacts.begin(), contacts.end());
+    for (int k = 0; k < T; ++k) {
+        
+    }
+}
